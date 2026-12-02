@@ -1,0 +1,13 @@
+NET "seg[0]" LOC = "T3";
+NET "seg[1]" LOC = "R3";
+NET "seg[2]" LOC = "P6";
+NET "seg[3]" LOC = "N5";
+NET "seg[4]" LOC = "V9";
+NET "seg[5]" LOC = "T9";
+NET "seg[6]" LOC = "V4";
+NET "seg[7]" LOC = "T4";
+
+NET "sw[0]" LOC = "A10";
+NET "sw[1]" LOC = "D14";
+NET "sw[2]" LOC = "C14";
+NET "sw[3]" LOC = "P15";
