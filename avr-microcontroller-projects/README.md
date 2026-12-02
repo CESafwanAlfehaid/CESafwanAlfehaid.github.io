@@ -11,4 +11,3 @@ Coursework for COE 332 (Microcontrollers), Qassim University, 2026. ATmega328P p
 | 5 | ADC Measurement | Reads a potentiometer through the ADC and shows scaled distance and weight values on an LCD. | [report](05-adc-measurement.pdf) |
 | 6 | Temperature Control System | LM35 sensor, LCD, adjustable setpoint, and fan and heater control with a 2 degree hysteresis band. | [report](06-temperature-control.pdf), [code](06-temperature-control.c) |
 
-Report cover pages are removed.
