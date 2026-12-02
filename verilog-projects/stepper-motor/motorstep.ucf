@@ -1,0 +1,11 @@
+NET "clk" LOC = L15;
+
+NET "Q[0]" LOC = T3;
+NET "Q[1]" LOC = R3;
+NET "Q[2]" LOC = P6;
+NET "Q[3]" LOC = N5;
+NET "res" LOC = F6;
+
+NET "sw[0]" LOC = A10;
+NET "sw[1]" LOC = D14;
+NET "sw[2]" LOC = C14;

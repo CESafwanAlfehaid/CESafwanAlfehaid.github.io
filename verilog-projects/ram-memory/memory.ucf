@@ -1,0 +1,26 @@
+NET "Din[0]" LOC = "A10";               # Data Input Switches
+NET "Din[1]" LOC = "D14";
+
+
+NET "Wadd[0]" LOC = "C14";             # Write Address Switches
+
+NET "Wadd[1]" LOC = "P15";
+
+NET "Radd[0]" LOC = "P12";   # Read Address Switches
+
+NET "Radd[1]" LOC = "R5";
+
+
+NET "WE" LOC = "T5";         # Write and Read Enable
+
+NET "RE" LOC = "E4";
+
+
+
+NET "Dout[0]" LOC = "U18";   # Data Output LEDs
+
+NET "Dout[1]" LOC = "M14";
+
+
+
+NET "clk" LOC = "L15";

@@ -1,0 +1,5 @@
+NET "pwm" LOC = "T3"; # PWM Output to Motor Connection
+
+NET "res" LOC = "F6"; # Reset Input Switch/Button
+
+NET "CLKN" LOC = "L15"; # Onboard Clock Input
